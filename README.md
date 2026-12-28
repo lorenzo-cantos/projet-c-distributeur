@@ -17,5 +17,4 @@ Lorenzo Cantos (équipe en attente de la réponse des référents).
 `make` puis `./distributeur` (pour l'instant : vente d'un expresso).
 
 ## Usage de l'IA
-Claude (IA) a écrit la première version du module caisse, main.c, le Makefile,
-les fichiers .h, ce README et le changelog.
+Claude (IA) a écrit la première version du module caisse.
