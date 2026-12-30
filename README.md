@@ -14,7 +14,6 @@ Lorenzo Cantos, seul (accord de M. Auguste).
 01/01 au 03/01 tests, rapport, diaporama.
 
 ## Compiler et utiliser
-`make` puis `./distributeur` (pour l'instant : vente d'un expresso).
-
+`make` puis `./distributeur`
 ## Usage de l'IA
 Claude (IA) a écrit la première version du module caisse.
