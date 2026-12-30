@@ -1,7 +1,7 @@
 # Projet C : distributeur de boissons chaudes
 
 ## Membres et rôles
-Lorenzo Cantos (équipe en attente de la réponse des référents).
+Lorenzo Cantos, seul (accord de M. Auguste).
 
 ## Modules
 - caisse : encaissement, rendu de monnaie
