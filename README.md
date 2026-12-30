@@ -16,4 +16,4 @@ Lorenzo Cantos, seul (accord de M. Auguste).
 ## Compiler et utiliser
 `make` puis `./distributeur`
 ## Usage de l'IA
-Claude (IA) a écrit la première version du module caisse.
+Claude (IA) a écrit la première version du module caisse, m’a guidé sur tout les modules .h et .c et m’a aussi guidé sur GitHub 
