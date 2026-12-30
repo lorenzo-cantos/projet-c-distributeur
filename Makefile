@@ -1,10 +1,11 @@
 CC = gcc
 CFLAGS = -Wall -Wextra
+SRC = main.c caisse.c boissons.c interface.c stats.c
 
 all: distributeur
 
-distributeur: main.c caisse.c caisse.h
-	$(CC) $(CFLAGS) main.c caisse.c -o distributeur
+distributeur: $(SRC) caisse.h boissons.h interface.h stats.h
+	$(CC) $(CFLAGS) $(SRC) -o distributeur
 
 clean:
 	rm -f distributeur

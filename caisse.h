@@ -12,5 +12,6 @@ int valeurPiece(int i);
 int encaisser(Caisse *c, int valeur);          /* 1 si piece acceptee, 0 sinon */
 int rendre(Caisse *c, int montant, int rendu[NB_PIECES]); /* 1 si possible */
 void retirer(Caisse *c, const int pieces[NB_PIECES]);
+void afficherCaisse(const Caisse *c);
 
 #endif

@@ -1,3 +1,4 @@
+#include <stdio.h>
 #include "caisse.h"
 
 int valeurPiece(int i)
@@ -38,4 +39,15 @@ int rendre(Caisse *c, int montant, int rendu[NB_PIECES])
         return 0;
     retirer(c, rendu);
     return 1;
+}
+
+void afficherCaisse(const Caisse *c)
+{
+    int total = 0;
+    printf("\n--- Caisse ---\n");
+    for (int i = 0; i < NB_PIECES; i++) {
+        printf("%3d centimes : %d\n", valeurPiece(i), c->nb[i]);
+        total += valeurPiece(i) * c->nb[i];
+    }
+    printf("Total : %d.%02d euro\n", total / 100, total % 100);
 }
